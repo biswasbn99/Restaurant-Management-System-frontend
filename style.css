@@ -1,0 +1,88 @@
+.authorSocial{
+    display: flex;
+    background-color:#183354;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.authorLeftPart a{
+    color:white;
+    text-decoration: none;
+    padding-left: 10px;  
+}
+
+.authorrightPart a{
+    display: flex;
+     color:white;
+    padding-right: 10px;  
+}
+
+
+.authorLeftPart,
+.authorrightPart{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.authorSocial a,
+.authorSocial i,
+.authorSocial svg{
+    color: white;
+    fill: white;
+    text-decoration: none;
+}
+
+.navbar{
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    align-items: center;
+   
+
+}
+.sideBar{
+    overflow: hidden;
+}
+.menu{
+    
+    display: flex;
+    gap: 10px;
+      
+}
+.searchBox{
+    display: flex;
+    align-items: center;
+   
+}
+.searchBox input{
+    padding:6px;
+    border-radius: 10px;
+
+}
+
+.rightPart{
+    display: flex;
+    gap: 15px;
+}
+.hero{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.foodNewDaily{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+.exploreRecipies{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
